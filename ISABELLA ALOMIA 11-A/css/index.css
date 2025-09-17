@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"Arimo", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+#inicio{
+    background: linear-gradient(rgba(239, 224, 110, 0.6), rgba(235, 222, 123, 0.6)), url("../assets/pompompurin-sanrio-.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+}
